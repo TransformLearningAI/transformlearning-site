@@ -6,6 +6,56 @@
 
 export const POSTS = [
   {
+    slug: 'wanted-ai-implementer-must-pretend-convincingly',
+    title: "Wanted: AI Implementer. Must Pretend Convincingly.",
+    date: '2026-12-08',
+    author: 'Jeff Ritter',
+    summary: "Everybody is hiring someone to implement AI. Read enough of the postings and they blur into one. So I translated it.",
+    body: `I have been reading job boards lately, and one title keeps showing up. AI Implementation Lead. AI Transformation Manager. Director of AI Strategy and Adoption.
+
+There are a lot of them. Colleges, companies, nonprofits, hospitals. Everybody is hiring someone to implement AI.
+
+Read enough of these postings and they start to blur into one. So I translated it.
+
+## The honest version of the posting
+
+> We need someone with more experience than we have in figuring out this mess. No one here knows how or why we are going to implement AI, but it seems like we have to.
+>
+> If you can pretend you are an expert, we will pretend to listen to you. Then, hopefully, our customers or students will pretend to be glad we are implementing AI into the many things we used to do that were just fine before.
+
+That is sarcastic. It is also pretty close to the truth.
+
+## Tell your broker
+
+Here is the odd part. Seeing all of these jobs makes me somewhat believe we are not in an AI bubble.
+
+Organizations do not hire for things they plan to forget. All this hiring says AI will grow into an immense share of the economy pretty soon. Maybe not soon soon. But soon enough.
+
+Will it pay off? No one knows. It should make some people more productive, more imaginative and more successful at their jobs, whether they are teaching, administrating or producing something real.
+
+It will also displace others. If that is you, go figure out right away what you really want to do with your life. Artisan, hermit, sales jockey. AI can help you make that happen.
+
+Just don't settle for fitting into another slot you didn't like either.
+
+## To the AI implementer on campus
+
+I can picture you. You are the person some people run from and others run toward.
+
+Either way, the main thing to do in that job is what a good doctor does. Listen.
+
+Listen before you prescribe. The people in front of you know what hurts and what has worked for years.
+
+## From the slight sidelines
+
+Good luck. I am watching, but from the slight sidelines, as a builder who is only mildly interested in large-scale implementation.
+
+My worry is speed. This may be moving too fast for organizations and companies to make it work, feel comfortable and succeed.
+
+So try the gradual method. Or look for one or two really transformative ways AI can make a difference, and don't sweat the small stuff. It has worked for years that way.
+
+And don't overcomplicate something with AI that doesn't need to be.`,
+  },
+  {
     slug: 'singapore-mandated-ai-literacy-but-how-do-you-know-its-working',
     title: "Singapore Mandated AI Literacy. But How Do You Know It's Working?",
     date: '2026-11-28',
